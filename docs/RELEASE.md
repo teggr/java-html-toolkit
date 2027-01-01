@@ -22,7 +22,7 @@ VS Code extension:
 
 ## Prerequisites
 
-- Java 17+
+- Java 21+
 - Node.js 18+
 - A Maven Central publishing token and namespace access for `io.github.teggr`.
 - A GPG signing key available as a private-key export and its passphrase.

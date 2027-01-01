@@ -11,7 +11,7 @@ https://marketplace.visualstudio.com/items?itemName=RebelCraft.java-html-toolkit
 - [Maven](https://maven.apache.org/) 3.9+ or the repository `mvnw` wrapper
 - [Node.js](https://nodejs.org/) 18+
 - [VS Code](https://code.visualstudio.com/) 1.85+
-- [Java](https://adoptium.net/) 17+
+- [Java](https://adoptium.net/) 21+
 - [Language Support for Java by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.java)
 
 The extension declares `redhat.java` as a dependency and bundles Maven for Java / Project Manager for Java in its extension pack metadata so the expected Java workspace tooling is installed alongside it. The extension itself is built through the root Maven reactor, while its npm scripts remain the local implementation detail.
