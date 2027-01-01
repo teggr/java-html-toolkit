@@ -2,6 +2,10 @@
 
 Toolkit for developing, previewing, verifying and testing HTML-producing Java code.
 
+## Requirements
+
+The toolkit requires **Java 21 or newer**. Java 17 is no longer supported: artifacts are compiled for Java 21 and will not run on Java 17.
+
 ## Modules
 
 - `vscode-extension`: VS Code extension that discovers `@Preview` methods, compiles projects, and renders HTML. It is built from the root Maven reactor and keeps its npm scripts as the local implementation detail.
@@ -215,7 +219,7 @@ templates. Null values are permitted; the parameter map is defensively copied.
 JTE HTML mode escapes interpolated values.
 
 The default embedded engine compiles source templates on demand using a
-**JDK 17+**, not a JRE. Maven's standard resource copying puts templates on the
+**JDK 21+**, not a JRE. Maven's standard resource copying puts templates on the
 runtime classpath, including when packaged in a JAR; no JTE Maven plugin,
 Spring context, custom engine, or extension configuration is required. Generated
 classes use a fresh temporary directory that is removed after rendering.
