@@ -16,7 +16,7 @@
     <description>Optional JTE adapter for the Java HTML Toolkit preview runtime.</description>
 
     <properties>
-        <jte.version>3.2.4</jte.version>
+        <jte.version>3.3.0</jte.version>
     </properties>
 
     <dependencies>
