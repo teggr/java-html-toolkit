@@ -931,7 +931,7 @@ function runJavaMethod(
                 if (fs.existsSync(argFile)) {
                     fs.unlinkSync(argFile);
                 }
-            } catch (cleanupErr) {
+            } catch {
                 // Ignore cleanup errors
             }
             
@@ -948,7 +948,7 @@ function runJavaMethod(
                 if (fs.existsSync(argFile)) {
                     fs.unlinkSync(argFile);
                 }
-            } catch (cleanupErr) {
+            } catch {
                 // Ignore cleanup errors
             }
             reject(new Error(`Failed to spawn Java process: ${err.message}`));
