@@ -18,7 +18,7 @@
     <description>Spring Boot bookstore application demonstrating Thymeleaf previews.</description>
 
     <properties>
-        <spring-boot.version>3.5.0</spring-boot.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
     </properties>
 
     <dependencyManagement>
